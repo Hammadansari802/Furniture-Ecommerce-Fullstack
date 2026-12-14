@@ -16,7 +16,7 @@ function Login() {
     setError("");
 
     try {
-      await axios.post("http://localhost:5000/api/v1/auth/login", {
+      await axios.post("https://furniture-ecommerce-fullstack-aq68.onrender.com/api/v1/auth/login", {
         email,
         password,
       });
