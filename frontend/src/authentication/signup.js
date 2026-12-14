@@ -16,7 +16,7 @@ function Signup() {
     setError("");
 
     try {
-      await axios.post("http://localhost:5000/api/v1/auth/register", {
+      await axios.post("https://furniture-ecommerce-fullstack-aq68.onrender.com/api/v1/auth/register", {
         name,
         email,
         password,

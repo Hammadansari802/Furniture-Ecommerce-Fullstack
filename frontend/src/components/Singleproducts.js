@@ -46,7 +46,7 @@ function Singleproducts() {
   useEffect(()=>{
   
     try {
-       axios.get("http://localhost:5000/api/v1/products/static").then((res)=>{
+       axios.get("https://furniture-ecommerce-fullstack-aq68.onrender.com/api/v1/products/static").then((res)=>{
         const products = res.data.products || res.data;
         const foundproducts = products.find((product)=>String(product._id || product.id)=== String(id))
         setProduct(foundproducts)

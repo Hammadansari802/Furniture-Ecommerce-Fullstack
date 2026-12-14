@@ -69,7 +69,7 @@ function Products() {
     // fetch from API
     setLoading(true);
     try {
-      axios.get("http://localhost:5000/api/v1/products").then((res) => {
+      axios.get("https://furniture-ecommerce-fullstack-aq68.onrender.com/api/v1/products").then((res) => {
         const item = res.data.products || res.data;
 
         setProducts(item);
