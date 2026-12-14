@@ -9,7 +9,7 @@ function Navbar() {
       <div className="top-header">
        
         <Link to="login ">Sign in</Link>
-        <Link to="/signup">Create Acount</Link>
+        <Link to="/signup">Create Account</Link>
       </div>
       <nav>
         <div className="navbar" >
