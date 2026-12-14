@@ -4,7 +4,7 @@ import { Link, useNavigate } from "react-router-dom";
 import { toast } from "react-toastify";
 function Signup() {
   const [name, setName] = useState("");
-  const [error, setError] = useState("");
+  const [ setError] = useState("");
   const [Loading, setLoading] = useState(false);
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
