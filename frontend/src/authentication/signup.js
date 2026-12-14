@@ -4,7 +4,7 @@ import { Link, useNavigate } from "react-router-dom";
 import { toast } from "react-toastify";
 function Signup() {
   const [name, setName] = useState("");
-  const [ setError] = useState("");
+
   const [Loading, setLoading] = useState(false);
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
@@ -13,7 +13,7 @@ function Signup() {
   const handleSubmit = async (e) => {
     e.preventDefault();
     setLoading(true);
-    setError("");
+    
 
     try {
       await axios.post("https://furniture-ecommerce-fullstack-aq68.onrender.com/api/v1/auth/register", {
@@ -31,7 +31,7 @@ function Signup() {
         typeof backendError === "string"
           ? backendError
           : backendError?.msg || backendError?.message || "creation Failed";
-      // setError(errorMessage)
+      
       toast.error(errorMessage);
     } finally {
       setLoading(false);
@@ -42,8 +42,8 @@ function Signup() {
     <>
       <section className="auth-container">
         <div className="auth-card">
-          <h2>Register</h2>
-          {/* { error && <p className="auth-error">{error}</p> } */}
+          <h2>Register</h2>  
+        
           <form className="auth-form" onSubmit={handleSubmit}>
             <label htmlFor="name">Username</label>
             <input
