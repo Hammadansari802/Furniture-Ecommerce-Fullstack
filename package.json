@@ -1,0 +1,20 @@
+{
+  "name": "store-api",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "server": "cd backend && npm start",
+    "start": "node app.js",
+    "client": "cd frontend && npm start",
+    "both": "concurrently \"npm run server\" \"npm run client\""
+  },
+  "devDependencies": {
+    "concurrently": "^10.0.6"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "react-router-dom": "^7.18.5",
+    "react-toastify": "^11.2.0"
+  }
+}
